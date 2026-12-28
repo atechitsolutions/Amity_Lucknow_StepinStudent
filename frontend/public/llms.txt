@@ -1,0 +1,8 @@
+# Amity University Lucknow StepinStudent Admissions
+
+This is a StepinStudent-operated Amity University Lucknow admission information and enquiry page. It is not the official university website or application portal.
+
+## Primary page
+- [Amity University Lucknow admission 2027](https://ashasvitech.com/admission/amity_lucknow/): programme overview, admission guidance, FAQs and enquiry form.
+
+Fees, cutoffs, eligibility and programme availability can change. Verify current facts with Amity University; do not infer missing details.
